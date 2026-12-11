@@ -1,60 +1,81 @@
-# CodeIgniter 4 Application Starter
+# NEWSAPP_codeigniter4 – DailyNews
 
-## What is CodeIgniter?
+NEWSAPP_codeigniter4 is a news management web application developed using the CodeIgniter 4 PHP framework and MySQL. The project provides functionality for displaying news articles, browsing categories, searching for articles and managing news content through an administrative section.
 
-CodeIgniter is a PHP full-stack web framework that is light, fast, flexible and secure.
-More information can be found at the [official site](https://codeigniter.com).
+## Features
 
-This repository holds a composer-installable app starter.
-It has been built from the
-[development repository](https://github.com/codeigniter4/CodeIgniter4).
+- **Home Page:** Displays news articles.
+- **Article Details:** View individual news articles.
+- **Category:** Browse news articles by category.
+- **Search:** Search for available articles.
+- **Login:** User authentication.
+- **Signup:** User registration.
+- **Admin Dashboard:** Access administrative functionality.
+- **Manage Articles:** View and manage existing articles.
+- **Add Articles:** Add new news articles.
 
-More information about the plans for version 4 can be found in [CodeIgniter 4](https://forum.codeigniter.com/forumdisplay.php?fid=28) on the forums.
+## Technologies Used
 
-You can read the [user guide](https://codeigniter.com/user_guide/)
-corresponding to the latest version of the framework.
+- PHP
+- CodeIgniter 4
+- MySQL
+- HTML
+- CSS
+- JavaScript
+- Composer
 
-## Installation & updates
+## Framework Version
 
-`composer create-project codeigniter4/appstarter` then `composer update` whenever
-there is a new release of the framework.
+CodeIgniter 4.7.6
 
-When updating, check the release notes to see if there are any changes you might need to apply
-to your `app` folder. The affected files can be copied or merged from
-`vendor/codeigniter4/framework/app`.
+## Database
 
-## Setup
+Database name: `dailynews`
 
-Copy `env` to `.env` and tailor for your app, specifically the baseURL
-and any database settings.
+The application uses MySQL with the following tables:
 
-## Important Change with index.php
+- `articles`
+- `categories`
+- `users`
 
-`index.php` is no longer in the root of the project! It has been moved inside the *public* folder,
-for better security and separation of components.
+## Installation and Setup
 
-This means that you should configure your web server to "point" to your project's *public* folder, and
-not to the project root. A better practice would be to configure a virtual host to point there. A poor practice would be to point your web server to the project root and expect to enter *public/...*, as the rest of your logic and the
-framework are exposed.
+1. Install XAMPP and Composer.
+2. Clone or download this repository.
+3. Open the project folder in Terminal.
+4. Install the project dependencies:
 
-**Please** read the user guide for a better explanation of how CI4 works!
+```bash
+composer install
+```
 
-## Repository Management
+5. Create a `.env` file using the provided `env` file:
 
-We use GitHub issues, in our main repository, to track **BUGS** and to track approved **DEVELOPMENT** work packages.
-We use our [forum](http://forum.codeigniter.com) to provide SUPPORT and to discuss
-FEATURE REQUESTS.
+```bash
+cp env .env
+```
 
-This repository is a "distribution" one, built by our release preparation script.
-Problems with it can be raised on our forum, or as issues in the main repository.
+6. Configure the database connection in `.env` according to your local MySQL setup.
+7. Create the `dailynews` database and ensure the required tables are available.
+8. Start the CodeIgniter development server:
 
-## Server Requirements
+```bash
+php spark serve
+```
 
-PHP version 8.2 or higher is required, with the following extensions installed:
+9. Open the application in your browser:
 
-- [intl](http://php.net/manual/en/intl.requirements.php)
-- [mbstring](http://php.net/manual/en/mbstring.installation.php)
+```text
+http://localhost:8080
+```
 
+## Purpose
+
+This project was developed to understand the implementation of a PHP web application using the CodeIgniter 4 framework. It demonstrates framework-based application development, database connectivity, routing, controllers, models and views.
+
+## Project Status
+
+Academic project – developed as part of learning PHP and the CodeIgniter 4 framework.
 > [!WARNING]
 > - The end of life date for PHP 7.4 was November 28, 2022.
 > - The end of life date for PHP 8.0 was November 26, 2023.
